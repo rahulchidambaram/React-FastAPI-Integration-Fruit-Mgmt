@@ -95,20 +95,3 @@ The React app will be live at **`http://localhost:5173`**.
 | **`POST`** | `/fruits` | Add a new fruit to the inventory | `{"name": "Mango"}` |
 
 ---
-
-## 💡 Git Repository Tip
-
-If you encounter the error `error: 'frontend/' does not have a commit checked out` when running `git add .`, it is because Vite initialized a `.git` repository inside the `frontend/` folder.
-
-To combine everything into a single root Git repository, run:
-
-```bash
-# Remove the nested .git folder inside frontend
-rm -rf frontend/.git      # macOS/Linux
-# or in Windows PowerShell:
-Remove-Item -Recurse -Force frontend\.git
-
-# Add files to root repository and commit
-git add .
-git commit -m "Add frontend, backend, and documentation"
-```
